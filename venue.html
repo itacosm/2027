@@ -7,6 +7,24 @@
 <meta name="description" content="ITACOSM-IASS 2027 – Data Abundance, Valid Inference: The Role of Surveys. Cremona, Italy, 29 June – 2 July 2027.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Campus photos (this page only) */
+.content > .photo-hero, .content > .photos, .content > .photos-city{max-width:none}
+.photo-hero, .photos figure, .photos-city figure{margin:0}
+.photo-hero{margin:1.6rem 0}
+.photo-hero img, .photos img, .photos-city img{display:block;width:100%;height:auto;object-fit:cover}
+.photo-hero img{aspect-ratio:2/1}
+.photo-hero figcaption, .photos figcaption, .photos-city figcaption{margin-top:.4rem;font-size:.88rem;line-height:1.4;color:var(--muted)}
+.photos, .photos-city{display:grid;gap:1.2rem;margin:1.4rem 0 2.2rem}
+@media (min-width:44rem){
+  .photos-city{grid-template-columns:1.687fr .751fr} /* same height for both photos */
+  .photos{grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto}
+  .photos .tall{grid-row:1 / span 2;display:flex;flex-direction:column}
+  .photos .tall img{flex:1 1 0;min-height:0}
+}
+.airports li{margin-bottom:.7rem}
+@media (max-width:43.99rem){.photo-hero img{aspect-ratio:3/2}}
+</style>
 </head>
 <body>
 <header class="masthead">
@@ -29,6 +47,11 @@
 <h1>Venue</h1>
 <p class="lead">The conference takes place at the <strong>Santa Monica Campus</strong> of the Università Cattolica del Sacro Cuore in Cremona, a short walk from the historic centre.</p>
 
+<figure class="photo-hero">
+  <img src="figures/campus-entrance.jpg" width="1920" height="1281" alt="Brick façade of the former convent, with an arched passage leading to the cloister, a lawn and large white UNICATT letters">
+  <figcaption>The Santa Monica Campus, with the passage to the main cloister</figcaption>
+</figure>
+
 <div class="address">
   <p><strong>Università Cattolica del Sacro Cuore – Santa Monica Campus</strong><br>
   Via Bissolati 74, 26100 Cremona, Italy (main pedestrian entrance)</p>
@@ -39,21 +62,54 @@
 <p>Cremona lies on the north bank of the river Po, in southern Lombardy. Its medieval centre is built around Piazza del Duomo, with the Romanesque Cathedral, the octagonal Baptistery, the Palazzo Comunale and the Torrazzo, the bell tower that dominates the city skyline and is among the tallest brick towers in Europe.</p>
 <p>The city is world-famous for violin making. The tradition of the Amati, Guarneri and Stradivari workshops is still alive today in the many luthiers working in town, and the traditional violin craftsmanship of Cremona is inscribed on UNESCO's list of the Intangible Cultural Heritage of Humanity. Cremona is also known for its food: torrone, mostarda, cured meats and cheeses.</p>
 
+<div class="photos-city">
+  <figure>
+    <img src="figures/Cremona_1.jpg" width="960" height="569" loading="lazy" alt="View over the tiled roofs of Cremona, with the Cathedral and the Torrazzo bell tower against a blue sky">
+    <figcaption>The Cathedral and the Torrazzo above the roofs of the city centre. Photo: Bensch, Wikimedia Commons</figcaption>
+  </figure>
+  <figure>
+    <img src="figures/Cremona_2.jpg" width="960" height="1279" loading="lazy" alt="Marble façade of Cremona Cathedral with its rose window, and the brick Torrazzo bell tower on the left">
+    <figcaption>The Cathedral façade and the Torrazzo. Photo: Marcelaisabel98, Wikimedia Commons</figcaption>
+  </figure>
+</div>
+
 <h2>The campus</h2>
 <p>The Università Cattolica has been present in Cremona since 1984, with programmes in agricultural, food and environmental sciences and in economics. Since the 2020/21 academic year, teaching and research take place in the restored former convent of Santa Monica, a historic building in the city centre.</p>
+
+<div class="photos">
+  <figure class="tall">
+    <img src="figures/campus-hall.jpg" width="1300" height="1232" loading="lazy" alt="Long entrance hall with exposed timber beams, glazed arches, a stone staircase and a white reception desk">
+    <figcaption>The entrance hall and reception desk</figcaption>
+  </figure>
+  <figure>
+    <img src="figures/campus-cloister.jpg" width="1200" height="800" loading="lazy" alt="Cloister with pointed arches on brick columns around a lawn, with a bronze statue at the crossing of the paths">
+    <figcaption>The main cloister</figcaption>
+  </figure>
+  <figure>
+    <img src="figures/campus-garden.jpg" width="1200" height="800" loading="lazy" alt="Lawn with rows of stone benches between the restored brick buildings">
+    <figcaption>The lawn between the campus buildings</figcaption>
+  </figure>
+</div>
 
 <h2>How to get there</h2>
 
 <h3>By plane</h3>
-<p>The nearest international airports are:</p>
-<ul>
-  <li>Milan Linate (LIN) and Milan Malpensa (MXP), with connections to Milano Centrale railway station</li>
-  <li>Bergamo Orio al Serio (BGY)</li>
-  <li>Verona Villafranca (VRN)</li>
-  <li>Bologna Guglielmo Marconi (BLQ)</li>
-  <li>Parma Giuseppe Verdi (PMF)</li>
+<p>The nearest international airports are listed below, with the approximate travel time to Cremona station by the fastest regular public transport, connections included.</p>
+<ul class="airports">
+  <li><strong>Parma Giuseppe Verdi (PMF)</strong> – about 1 h 45 min<br>
+    Bus 6 to Parma station, then train to Cremona, changing at Fidenza or Piadena.</li>
+  <li><strong>Milan Linate (LIN)</strong> – about 2 h<br>
+    Metro M4 to Dateo, suburban train to Milano Rogoredo, then direct RE11 train to Cremona.</li>
+  <li><strong>Milan Malpensa (MXP)</strong> – about 2 h 30 min<br>
+    Malpensa Express to Milano Centrale, then direct RE11 train to Cremona (about 1 h 10 min).</li>
+  <li><strong>Bergamo Orio al Serio (BGY)</strong> – about 2 h (by bus, direct connection) or about 2h 30 min by train<br>
+    Airport Bus (line 1) to Bergamo station, then train to Cremona, changing at Treviglio.</li>
+  <li><strong>Verona Villafranca (VRN)</strong> – about 2 h 30 min<br>
+    Airlink bus 199 to Verona Porta Nuova station, then train to Cremona, changing at Brescia.</li>
+  <li><strong>Bologna Guglielmo Marconi (BLQ)</strong> – 2 h 30 min to 3 h<br>
+    Marconi Express monorail to Bologna Centrale, then train to Cremona, usually changing at Fidenza.</li>
 </ul>
-<p>From all of them, Cremona is best reached by train or by car.</p>
+<p class="note">Times are indicative and depend on connections: some trains run only every one or two hours, with fewer services in the evening and on Sundays. Please check the timetable for your travel date.</p>
 
 <h3>By train</h3>
 <p>Cremona railway station has direct regional services from Milan and from Brescia, and connections to Mantua and Piacenza. Timetables and tickets: <a href="https://www.trenord.it/en/" target="_blank" rel="noopener">Trenord</a> and <a href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener">Trenitalia</a>.</p>
